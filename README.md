@@ -14,6 +14,29 @@
   <span>Remote, working worldwide</span>
 </div>
 
+<br>
+
+<div align="center">
+  <img src="https://visitor-badge.laobi.icu/badge?page_id=Vanflame.Vanflame" alt="Vanflame profile visitor count">
+</div>
+
+---
+
+## Public GitHub pulse
+
+Most production work is private, so these cards only reflect the public repositories. The streak is still useful as a build-in-public signal.
+
+<table align="center">
+  <tr>
+    <td width="42%" align="center">
+      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Vanflame&layout=compact&theme=tokyonight" alt="Top languages across Vanflame public repositories" width="100%">
+    </td>
+    <td width="58%" align="center">
+      <img src="https://streak-stats.demolab.com/?user=Vanflame&theme=tokyonight" alt="Vanflame GitHub contribution streak" width="100%">
+    </td>
+  </tr>
+</table>
+
 ---
 
 ## Stack
@@ -51,12 +74,12 @@ I build across product interfaces, backend systems, data, deployment and hardwar
 
 | System | What it does | Live |
 | --- | --- | --- |
-| **PC Shop POS** | Point-of-sale, inventory, quotations and backend operations for a PC retail workflow | [Open demo](https://site-sandy-beta-77.vercel.app) |
-| **PC Builder Plugin** | WooCommerce PC configurator with compatibility checks, saved builds and branded quotations | [Open demo](https://pc-builder-plugin-gamma.vercel.app) |
-| **PC Builder API** | Serverless catalog, search, compatibility scoring and licensing API | [Open demo](https://dream-pc-builder-api-peach.vercel.app) |
-| **IoT Noise Monitor** | Noise-level sensing with device UI and live monitoring dashboard | [Open demo](https://noise-monitoring-iot.vercel.app) |
-| **Pharma Direct** | B2B pharmaceutical ordering, catalog search, account limits and dispatch workflow | [Open demo](https://pharma-direct.vercel.app) |
-| **GSM SMS Gateway** | Managed messaging gateway firmware for controlled SIM800 deployments | [Open demo](https://sim800-gateway.vercel.app) |
+| **PC Shop POS** | Point-of-sale, inventory, quotations and backend operations for a PC retail workflow | [Open demo](https://vanflame.github.io/demos/pc-shop-pos/) |
+| **PC Builder Plugin** | WooCommerce PC configurator with compatibility checks, saved builds and branded quotations | [Open demo](https://vanflame.github.io/demos/pc-builder-plugin/) |
+| **PC Builder API** | Serverless catalog, search, compatibility scoring and licensing API | [Open demo](https://vanflame.github.io/demos/pc-builder-api/) |
+| **IoT Noise Monitor** | Noise-level sensing with device UI and live monitoring dashboard | [Open demo](https://vanflame.github.io/demos/noise-monitor/) |
+| **Pharma Direct** | B2B pharmaceutical ordering, catalog search, account limits and dispatch workflow | [Open demo](https://vanflame.github.io/demos/pharma-direct/) |
+| **GSM SMS Gateway** | Managed messaging gateway firmware for controlled SIM800 deployments | [Open demo](https://vanflame.github.io/demos/sim800-gateway/) |
 
 Visual case studies, screenshots and the interactive stack section are on the [portfolio](https://vanflame.github.io/).
 
