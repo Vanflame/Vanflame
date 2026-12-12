@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330" role="img" aria-labelledby="title desc">
+  <title id="title">Vanflame delivery system</title>
+  <desc id="desc">A compact visual workflow for diagnosis, design, build, connection and launch</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#111318"/><stop offset="1" stop-color="#08090c"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#e94f1d"/><stop offset="1" stop-color="#ffc247"/>
+    </linearGradient>
+    <filter id="soft" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="10"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="330" rx="24" fill="url(#bg)"/>
+  <ellipse cx="1050" cy="72" rx="260" ry="120" fill="#ff8a00" opacity="0.13" filter="url(#soft)"/>
+  <g stroke="#ffffff" opacity="0.05"><path d="M0 66h1200M0 132h1200M0 198h1200M0 264h1200M120 0v330M240 0v330M360 0v330M480 0v330M600 0v330M720 0v330M840 0v330M960 0v330M1080 0v330"/></g>
+  <rect x="1" y="1" width="1198" height="328" rx="23" fill="none" stroke="#ffffff" stroke-opacity="0.09"/>
+  <text x="48" y="52" fill="#ff9b34" font-family="Consolas,monospace" font-size="12" letter-spacing="2.4">DELIVERY SYSTEM</text>
+  <text x="48" y="88" fill="#f5f7fa" font-family="Arial,sans-serif" font-size="30" font-weight="700" letter-spacing="-1">If it does not keep the business running, it does not ship</text>
+  <text x="48" y="116" fill="#9aa3ad" font-family="Arial,sans-serif" font-size="15">One operating path from diagnosis to launch</text>
+
+  <g font-family="Arial,sans-serif">
+    <g transform="translate(48 145)">
+      <rect width="164" height="92" rx="14" fill="#ffffff" opacity="0.035" stroke="#ffffff" stroke-opacity="0.09"/>
+      <text x="18" y="26" fill="#ff9b34" font-family="Consolas,monospace" font-size="10" letter-spacing="1.4">01</text>
+      <circle cx="134" cy="26" r="9" fill="none" stroke="#ff8a00" stroke-width="2"/><circle cx="134" cy="26" r="2" fill="#37d67a"/>
+      <text x="18" y="52" fill="#f5f7fa" font-size="17" font-weight="700">Diagnose</text>
+      <text x="18" y="73" fill="#9aa3ad" font-size="11">failure cost</text>
+    </g>
+    <path d="M222 191h22" stroke="url(#accent)" stroke-width="2" stroke-linecap="round"/><path d="M238 186l8 5-8 5" fill="none" stroke="#ffc247" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <g transform="translate(232 145)">
+      <rect width="164" height="92" rx="14" fill="#ffffff" opacity="0.035" stroke="#ffffff" stroke-opacity="0.09"/>
+      <text x="18" y="26" fill="#ff9b34" font-family="Consolas,monospace" font-size="10" letter-spacing="1.4">02</text>
+      <path d="M123 34h22v-22h-22zM128 28l6-10 6 10" fill="none" stroke="#5ab1f7" stroke-width="2"/>
+      <text x="18" y="52" fill="#f5f7fa" font-size="17" font-weight="700">Map</text>
+      <text x="18" y="73" fill="#9aa3ad" font-size="11">flow before code</text>
+    </g>
+    <path d="M406 191h22" stroke="url(#accent)" stroke-width="2" stroke-linecap="round"/><path d="M422 186l8 5-8 5" fill="none" stroke="#ffc247" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <g transform="translate(416 145)">
+      <rect width="164" height="92" rx="14" fill="#ffffff" opacity="0.035" stroke="#ffffff" stroke-opacity="0.09"/>
+      <text x="18" y="26" fill="#ff9b34" font-family="Consolas,monospace" font-size="10" letter-spacing="1.4">03</text>
+      <rect x="124" y="12" width="22" height="22" rx="5" fill="none" stroke="#42d3a5" stroke-width="2"/><path d="M128 28l6-10 6 10" stroke="#42d3a5" stroke-width="2" fill="none"/>
+      <text x="18" y="52" fill="#f5f7fa" font-size="17" font-weight="700">Design</text>
+      <text x="18" y="73" fill="#9aa3ad" font-size="11">obvious interface</text>
+    </g>
+    <path d="M590 191h22" stroke="url(#accent)" stroke-width="2" stroke-linecap="round"/><path d="M606 186l8 5-8 5" fill="none" stroke="#ffc247" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <g transform="translate(600 145)">
+      <rect width="164" height="92" rx="14" fill="#ffffff" opacity="0.035" stroke="#ffffff" stroke-opacity="0.09"/>
+      <text x="18" y="26" fill="#ff9b34" font-family="Consolas,monospace" font-size="10" letter-spacing="1.4">04</text>
+      <path d="M126 16h18v18h-18zM132 34v8M122 25h-8M144 25h8" fill="none" stroke="#ffc247" stroke-width="2"/>
+      <text x="18" y="52" fill="#f5f7fa" font-size="17" font-weight="700">Build</text>
+      <text x="18" y="73" fill="#9aa3ad" font-size="11">app, API, firmware</text>
+    </g>
+    <path d="M774 191h22" stroke="url(#accent)" stroke-width="2" stroke-linecap="round"/><path d="M790 186l8 5-8 5" fill="none" stroke="#ffc247" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <g transform="translate(784 145)">
+      <rect width="164" height="92" rx="14" fill="#ffffff" opacity="0.035" stroke="#ffffff" stroke-opacity="0.09"/>
+      <text x="18" y="26" fill="#ff9b34" font-family="Consolas,monospace" font-size="10" letter-spacing="1.4">05</text>
+      <circle cx="128" cy="23" r="6" fill="none" stroke="#4dd5e6" stroke-width="2"/><circle cx="144" cy="23" r="6" fill="none" stroke="#4dd5e6" stroke-width="2"/><path d="M134 23h4" stroke="#4dd5e6" stroke-width="2"/>
+      <text x="18" y="52" fill="#f5f7fa" font-size="17" font-weight="700">Connect</text>
+      <text x="18" y="73" fill="#9aa3ad" font-size="11">data and services</text>
+    </g>
+    <path d="M958 191h22" stroke="url(#accent)" stroke-width="2" stroke-linecap="round"/><path d="M974 186l8 5-8 5" fill="none" stroke="#ffc247" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <g transform="translate(968 145)">
+      <rect width="184" height="92" rx="14" fill="#ffffff" opacity="0.035" stroke="#ffffff" stroke-opacity="0.09"/>
+      <text x="18" y="26" fill="#ff9b34" font-family="Consolas,monospace" font-size="10" letter-spacing="1.4">06</text>
+      <path d="M144 34l8-18 8 18M146 27h12" fill="none" stroke="#37d67a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="18" y="52" fill="#f5f7fa" font-size="17" font-weight="700">Launch</text>
+      <text x="18" y="73" fill="#9aa3ad" font-size="11">tested and maintained</text>
+    </g>
+  </g>
+
+  <g font-family="Consolas,monospace" font-size="11" letter-spacing="1.2">
+    <rect x="48" y="266" width="218" height="34" rx="8" fill="#37d67a" opacity="0.09" stroke="#37d67a" stroke-opacity="0.28"/><circle cx="66" cy="283" r="4" fill="#37d67a"/><text x="80" y="287" fill="#9fe8bd">PRIVATE BY DEFAULT</text>
+    <rect x="282" y="266" width="250" height="34" rx="8" fill="#ffc247" opacity="0.09" stroke="#ffc247" stroke-opacity="0.28"/><circle cx="300" cy="283" r="4" fill="#ffc247"/><text x="314" y="287" fill="#ffe0a3">PUBLIC SAFE WORK ONLY</text>
+    <rect x="548" y="266" width="294" height="34" rx="8" fill="#ff6b57" opacity="0.08" stroke="#ff6b57" stroke-opacity="0.28"/><circle cx="566" cy="283" r="4" fill="#ff6b57"/><text x="580" y="287" fill="#ffb3aa">NO OPERATIONAL SECRETS</text>
+  </g>
+</svg>

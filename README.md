@@ -1,6 +1,6 @@
 <div align="center">
   <a href="https://vanflame.github.io/">
-    <img src="./assets/profile-banner-flame.gif" alt="Vanflame, full-stack developer, systems and IoT builder" width="100%">
+    <img src="./assets/profile-banner-fire.svg" alt="Vanflame, full-stack developer, systems and IoT builder" width="100%">
   </a>
 </div>
 
@@ -83,22 +83,9 @@ I build across product interfaces, backend systems, data, deployment and hardwar
 
 Visual case studies, screenshots and the interactive stack section are on the [portfolio](https://vanflame.github.io/).
 
-## Operating principle
+## Delivery system
 
-> If it does not keep the business running, it does not ship.
-
-## How I work
-
-1. **Diagnose:** clarify the business problem, users, data and failure cost.
-2. **Map:** design the flow before writing implementation code.
-3. **Design:** make the interface obvious for the person using it.
-4. **Build:** ship the web app, API, firmware or integration the problem actually needs.
-5. **Connect:** wire databases, payments, messaging, authentication and third-party systems.
-6. **Launch:** test the journey, handle failure paths and keep the system maintainable.
-
-## Repository posture
-
-Most production systems are private by design. Public repositories are limited to selected safe work, learning projects and portfolio material. Private client systems, internal automation and operational details are not exposed.
+<img src="./assets/delivery-system.svg" alt="Vanflame delivery system: diagnose, map, design, build, connect and launch" width="100%">
 
 ---
 
