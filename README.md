@@ -1,6 +1,6 @@
 <div align="center">
   <a href="https://vanflame.github.io/">
-    <img src="./assets/profile-banner-flame.svg" alt="Vanflame, full-stack developer, systems and IoT builder" width="100%">
+    <img src="./assets/profile-banner-flame.gif" alt="Vanflame, full-stack developer, systems and IoT builder" width="100%">
   </a>
 </div>
 
@@ -72,14 +72,14 @@ I build across product interfaces, backend systems, data, deployment and hardwar
 
 ## Selected public-safe systems
 
-| System | What it does | Live |
-| --- | --- | --- |
-| **PC Shop POS** | Point-of-sale, inventory, quotations and backend operations for a PC retail workflow | [Open demo](https://vanflame.github.io/demos/pc-shop-pos/) |
-| **PC Builder Plugin** | WooCommerce PC configurator with compatibility checks, saved builds and branded quotations | [Open demo](https://vanflame.github.io/demos/pc-builder-plugin/) |
-| **PC Builder API** | Serverless catalog, search, compatibility scoring and licensing API | [Open demo](https://vanflame.github.io/demos/pc-builder-api/) |
-| **IoT Noise Monitor** | Noise-level sensing with device UI and live monitoring dashboard | [Open demo](https://vanflame.github.io/demos/noise-monitor/) |
-| **Pharma Direct** | B2B pharmaceutical ordering, catalog search, account limits and dispatch workflow | [Open demo](https://vanflame.github.io/demos/pharma-direct/) |
-| **GSM SMS Gateway** | Managed messaging gateway firmware for controlled SIM800 deployments | [Open demo](https://vanflame.github.io/demos/sim800-gateway/) |
+<p align="center">
+  <a target="_blank" href="https://vanflame.github.io/demos/pc-shop-pos/" title="PC Shop POS demo"><img alt="PC Shop POS" height="86" src="./assets/demo-banners/pc-shop-pos.png"></a>
+  <a target="_blank" href="https://vanflame.github.io/demos/pc-builder-plugin/" title="PC Builder Plugin demo"><img alt="PC Builder Plugin" height="86" src="./assets/demo-banners/pc-builder-plugin.png"></a>
+  <a target="_blank" href="https://vanflame.github.io/demos/pc-builder-api/" title="PC Builder API demo"><img alt="PC Builder API" height="86" src="./assets/demo-banners/pc-builder-api.png"></a>
+  <a target="_blank" href="https://vanflame.github.io/demos/noise-monitor/" title="IoT Noise Monitor demo"><img alt="IoT Noise Monitor" height="86" src="./assets/demo-banners/noise-monitor.png"></a>
+  <a target="_blank" href="https://vanflame.github.io/demos/pharma-direct/" title="Pharma Direct demo"><img alt="Pharma Direct" height="86" src="./assets/demo-banners/pharma-direct.png"></a>
+  <a target="_blank" href="https://vanflame.github.io/demos/sim800-gateway/" title="GSM SMS Gateway demo"><img alt="GSM SMS Gateway" height="86" src="./assets/demo-banners/sim800-gateway.png"></a>
+</p>
 
 Visual case studies, screenshots and the interactive stack section are on the [portfolio](https://vanflame.github.io/).
 
