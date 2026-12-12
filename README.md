@@ -1,6 +1,6 @@
 <div align="center">
   <a href="https://vanflame.github.io/">
-    <img src="./assets/profile-banner.svg" alt="Vanflame, full-stack developer, systems and IoT builder" width="100%">
+    <img src="./assets/profile-banner-flame.svg" alt="Vanflame, full-stack developer, systems and IoT builder" width="100%">
   </a>
 </div>
 
