@@ -25,7 +25,7 @@
 ## Open source project
 
 <p align="center">
-  <a target="_blank" href="https://github.com/Vanflame/recon-md" title="Open the Recon MD repository"><img alt="Recon MD dashboard preview" src="./assets/repo-previews/recon-md-landing.webp" width="100%"></a>
+  <a target="_blank" href="https://github.com/Vanflame/recon-md" title="Open the Recon MD repository"><img alt="Recon MD dashboard preview" src="./assets/repo-previews/recon-md-preview.webp" width="100%"></a>
 </p>
 
 ---
