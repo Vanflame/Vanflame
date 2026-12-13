@@ -51,30 +51,33 @@ Most production work is private, so these cards only reflect the public reposito
 
 I build across product interfaces, backend systems, data, deployment and hardware. The icons below match the interactive stack on the portfolio.
 
-<table>
+<table width="100%">
+  <tr><td colspan="6" align="center"><sub><b>LANGUAGES &amp; FRONTEND</b></sub></td></tr>
   <tr>
-    <td align="center" width="16.6%"><img src="./assets/stack/javascript.svg" width="38" height="38" alt="JavaScript"><br><sub><b>JavaScript</b></sub></td>
-    <td align="center" width="16.6%"><img src="./assets/stack/typescript.svg" width="38" height="38" alt="TypeScript"><br><sub><b>TypeScript</b></sub></td>
-    <td align="center" width="16.6%"><img src="./assets/stack/php.svg" width="38" height="38" alt="PHP"><br><sub><b>PHP</b></sub></td>
-    <td align="center" width="16.6%"><img src="./assets/stack/cplusplus.svg" width="38" height="38" alt="C++"><br><sub><b>C++</b></sub></td>
-    <td align="center" width="16.6%"><img src="./assets/stack/react.svg" width="38" height="38" alt="React"><br><sub><b>React</b></sub></td>
-    <td align="center" width="16.6%"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/nextdotjs-white.svg"><img src="./assets/stack/nextdotjs.svg" width="38" height="38" alt="Next.js"></picture><br><sub><b>Next.js</b></sub></td>
+    <td align="center" width="16.6%"><img src="./assets/stack/javascript.svg" width="40" height="40" alt="JavaScript"><br><sub><b>JavaScript</b></sub></td>
+    <td align="center" width="16.6%"><img src="./assets/stack/typescript.svg" width="40" height="40" alt="TypeScript"><br><sub><b>TypeScript</b></sub></td>
+    <td align="center" width="16.6%"><img src="./assets/stack/cplusplus.svg" width="40" height="40" alt="C++"><br><sub><b>C++</b></sub></td>
+    <td align="center" width="16.6%"><img src="./assets/stack/react.svg" width="40" height="40" alt="React"><br><sub><b>React</b></sub></td>
+    <td align="center" width="16.6%"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/nextdotjs-white.svg"><img src="./assets/stack/nextdotjs.svg" width="40" height="40" alt="Next.js"></picture><br><sub><b>Next.js</b></sub></td>
+    <td align="center" width="16.6%"><img src="./assets/stack/tailwindcss.svg" width="40" height="40" alt="Tailwind CSS"><br><sub><b>Tailwind</b></sub></td>
   </tr>
+  <tr><td colspan="6" align="center"><sub><b>BACKEND &amp; DATA</b></sub></td></tr>
   <tr>
-    <td align="center"><img src="./assets/stack/tailwindcss.svg" width="38" height="38" alt="Tailwind CSS"><br><sub><b>Tailwind</b></sub></td>
-    <td align="center"><img src="./assets/stack/nodedotjs.svg" width="38" height="38" alt="Node.js"><br><sub><b>Node.js</b></sub></td>
-    <td align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/bun-white.svg"><img src="./assets/stack/bun.svg" width="38" height="38" alt="Bun"></picture><br><sub><b>Bun</b></sub></td>
-    <td align="center"><img src="./assets/stack/postgresql.svg" width="38" height="38" alt="PostgreSQL"><br><sub><b>PostgreSQL</b></sub></td>
-    <td align="center"><img src="./assets/stack/supabase.svg" width="38" height="38" alt="Supabase"><br><sub><b>Supabase</b></sub></td>
-    <td align="center"><img src="./assets/stack/firebase.svg" width="38" height="38" alt="Firebase"><br><sub><b>Firebase</b></sub></td>
+    <td align="center"><img src="./assets/stack/php.svg" width="40" height="40" alt="PHP"><br><sub><b>PHP</b></sub></td>
+    <td align="center"><img src="./assets/stack/nodedotjs.svg" width="40" height="40" alt="Node.js"><br><sub><b>Node.js</b></sub></td>
+    <td align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/bun-white.svg"><img src="./assets/stack/bun.svg" width="40" height="40" alt="Bun"></picture><br><sub><b>Bun</b></sub></td>
+    <td align="center"><img src="./assets/stack/postgresql.svg" width="40" height="40" alt="PostgreSQL"><br><sub><b>PostgreSQL</b></sub></td>
+    <td align="center"><img src="./assets/stack/supabase.svg" width="40" height="40" alt="Supabase"><br><sub><b>Supabase</b></sub></td>
+    <td align="center"><img src="./assets/stack/firebase.svg" width="40" height="40" alt="Firebase"><br><sub><b>Firebase</b></sub></td>
   </tr>
+  <tr><td colspan="6" align="center"><sub><b>PLATFORM &amp; HARDWARE</b></sub></td></tr>
   <tr>
-    <td align="center"><img src="./assets/stack/arduino.svg" width="38" height="38" alt="Arduino"><br><sub><b>Arduino</b></sub></td>
-    <td align="center"><img src="./assets/stack/wordpress.svg" width="38" height="38" alt="WordPress"><br><sub><b>WordPress</b></sub></td>
-    <td align="center"><img src="./assets/stack/woocommerce.svg" width="38" height="38" alt="WooCommerce"><br><sub><b>WooCommerce</b></sub></td>
-    <td align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/vercel-white.svg"><img src="./assets/stack/vercel.svg" width="38" height="38" alt="Vercel"></picture><br><sub><b>Vercel</b></sub></td>
-    <td align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/github-white.svg"><img src="./assets/stack/github.svg" width="38" height="38" alt="GitHub"></picture><br><sub><b>GitHub</b></sub></td>
-    <td align="center"></td>
+    <td align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/vercel-white.svg"><img src="./assets/stack/vercel.svg" width="40" height="40" alt="Vercel"></picture><br><sub><b>Vercel</b></sub></td>
+    <td align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/github-white.svg"><img src="./assets/stack/github.svg" width="40" height="40" alt="GitHub"></picture><br><sub><b>GitHub</b></sub></td>
+    <td align="center"><img src="./assets/stack/docker.svg" width="40" height="40" alt="Docker"><br><sub><b>Docker</b></sub></td>
+    <td align="center"><img src="./assets/stack/wordpress.svg" width="40" height="40" alt="WordPress"><br><sub><b>WordPress</b></sub></td>
+    <td align="center"><img src="./assets/stack/woocommerce.svg" width="40" height="40" alt="WooCommerce"><br><sub><b>WooCommerce</b></sub></td>
+    <td align="center"><img src="./assets/stack/arduino.svg" width="40" height="40" alt="Arduino"><br><sub><b>Arduino</b></sub></td>
   </tr>
 </table>
 
