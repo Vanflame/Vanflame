@@ -80,14 +80,20 @@ I build across product interfaces, backend systems, data, deployment and hardwar
 
 ## Selected public-safe systems
 
-<p align="center">
-  <a target="_blank" href="https://vanflame.github.io/demos/pc-shop-pos/" title="PC Shop POS demo"><img alt="PC Shop POS" height="86" src="./assets/demo-banners/pc-shop-pos.png"></a>
-  <a target="_blank" href="https://vanflame.github.io/demos/pc-builder-plugin/" title="PC Builder Plugin demo"><img alt="PC Builder Plugin" height="86" src="./assets/demo-banners/pc-builder-plugin.png"></a>
-  <a target="_blank" href="https://vanflame.github.io/demos/pc-builder-api/" title="PC Builder API demo"><img alt="PC Builder API" height="86" src="./assets/demo-banners/pc-builder-api.png"></a>
-  <a target="_blank" href="https://vanflame.github.io/demos/noise-monitor/" title="IoT Noise Monitor demo"><img alt="IoT Noise Monitor" height="86" src="./assets/demo-banners/noise-monitor.png"></a>
-  <a target="_blank" href="https://vanflame.github.io/demos/pharma-direct/" title="Pharma Direct demo"><img alt="Pharma Direct" height="86" src="./assets/demo-banners/pharma-direct.png"></a>
-  <a target="_blank" href="https://vanflame.github.io/demos/sim800-gateway/" title="GSM SMS Gateway demo"><img alt="GSM SMS Gateway" height="86" src="./assets/demo-banners/sim800-gateway.png"></a>
-</p>
+<table>
+  <tr>
+    <td width="50%"><a target="_blank" href="https://vanflame.github.io/demos/pc-shop-pos/" title="PC Shop POS demo"><img alt="PC Shop POS" src="./assets/demo-previews/pc-shop-pos.webp" width="100%"></a></td>
+    <td width="50%"><a target="_blank" href="https://vanflame.github.io/demos/pc-builder-plugin/" title="PC Builder Plugin demo"><img alt="PC Builder Plugin" src="./assets/demo-previews/pc-builder-plugin.webp" width="100%"></a></td>
+  </tr>
+  <tr>
+    <td width="50%"><a target="_blank" href="https://vanflame.github.io/demos/pc-builder-api/" title="PC Builder API demo"><img alt="PC Builder API" src="./assets/demo-previews/pc-builder-api.webp" width="100%"></a></td>
+    <td width="50%"><a target="_blank" href="https://vanflame.github.io/demos/noise-monitor/" title="IoT Noise Monitor demo"><img alt="IoT Noise Monitor" src="./assets/demo-previews/noise-monitor.webp" width="100%"></a></td>
+  </tr>
+  <tr>
+    <td width="50%"><a target="_blank" href="https://vanflame.github.io/demos/pharma-direct/" title="Pharma Direct demo"><img alt="Pharma Direct" src="./assets/demo-previews/pharma-direct.webp" width="100%"></a></td>
+    <td width="50%"><a target="_blank" href="https://vanflame.github.io/demos/sim800-gateway/" title="GSM SMS Gateway demo"><img alt="GSM SMS Gateway" src="./assets/demo-previews/sim800-gateway.webp" width="100%"></a></td>
+  </tr>
+</table>
 
 Visual case studies, screenshots and the interactive stack section are on the [portfolio](https://vanflame.github.io/).
 
