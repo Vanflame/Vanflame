@@ -22,6 +22,16 @@
 
 ---
 
+## Priority public repository
+
+<p align="center">
+  <a target="_blank" href="https://github.com/Vanflame/recon-md" title="Recon MD repository"><img alt="Recon MD" height="86" src="./assets/repo-banners/recon-md.png"></a>
+</p>
+
+Recon MD is the current public flagship: a Chrome extension that captures page traffic, security posture and design system data, then exports agent-ready `RECON.md` and `DESIGN.md` specs.
+
+---
+
 ## Public GitHub pulse
 
 Most production work is private, so these cards only reflect the public repositories. The streak is still useful as a build-in-public signal.
