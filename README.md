@@ -22,13 +22,11 @@
 
 ---
 
-## Priority public repository
+## Open source project
 
 <p align="center">
-  <a target="_blank" href="https://github.com/Vanflame/recon-md" title="Recon MD repository"><img alt="Recon MD" height="86" src="./assets/repo-banners/recon-md.png"></a>
+  <a target="_blank" href="https://github.com/Vanflame/recon-md" title="Open the Recon MD repository"><img alt="Recon MD dashboard preview" src="./assets/repo-previews/recon-md-dashboard.webp" width="100%"></a>
 </p>
-
-Recon MD is the current public flagship: a Chrome extension that captures page traffic, security posture and design system data, then exports agent-ready `RECON.md` and `DESIGN.md` specs.
 
 ---
 
