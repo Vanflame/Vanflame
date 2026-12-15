@@ -22,11 +22,14 @@
 
 ---
 
-## Open source project
+## Open source projects
 
-<p align="center">
-  <a target="_blank" href="https://github.com/Vanflame/recon-md" title="Open the Recon MD repository"><img alt="Recon MD dashboard preview" src="./assets/repo-previews/recon-md-preview.webp" width="100%"></a>
-</p>
+<table align="center">
+  <tr>
+    <td width="50%"><a target="_blank" href="https://github.com/Vanflame/recon-md" title="Open the Recon MD repository"><img alt="Recon MD dashboard preview" src="./assets/repo-previews/recon-md-preview.webp" width="100%"></a></td>
+    <td width="50%"><a target="_blank" href="https://github.com/Vanflame/tidy-disk-cleaner" title="Open the Tidy Disk Cleaner repository"><img alt="Tidy Disk Cleaner app preview" src="./assets/repo-previews/tidy-disk-cleaner-preview.webp" width="100%"></a></td>
+  </tr>
+</table>
 
 ---
 
