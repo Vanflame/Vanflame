@@ -26,18 +26,8 @@
 
 <table align="center">
   <tr>
-    <td width="50%" valign="top">
-      <a target="_blank" href="https://recon.vanflame.dev" title="Open the Recon MD site"><img alt="Recon MD dashboard preview" src="./assets/repo-previews/recon-md-preview.webp" width="100%"></a>
-      <br>
-      <strong>Recon MD</strong><br>
-      <sub>recon.vanflame.dev</sub>
-    </td>
-    <td width="50%" valign="top">
-      <a target="_blank" href="https://tidy.vanflame.dev" title="Open the Tidy site"><img alt="Tidy Disk Cleaner app preview" src="./assets/repo-previews/tidy-disk-cleaner-preview.webp" width="100%"></a>
-      <br>
-      <strong>Tidy Disk Cleaner</strong><br>
-      <sub>tidy.vanflame.dev</sub>
-    </td>
+    <td width="50%"><a target="_blank" href="https://recon.vanflame.dev" title="Open the Recon MD site"><img alt="Recon MD project card" src="./assets/repo-cards/recon-md-card.webp" width="100%"></a></td>
+    <td width="50%"><a target="_blank" href="https://tidy.vanflame.dev" title="Open the Tidy site"><img alt="Tidy Disk Cleaner project card" src="./assets/repo-cards/tidy-disk-cleaner-card.webp" width="100%"></a></td>
   </tr>
 </table>
 
